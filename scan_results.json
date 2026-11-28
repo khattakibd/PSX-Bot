@@ -121,8 +121,8 @@
     },
     "GHNI": {
         "close": 1183.27,
-        "signal": "EXIT (TRAIL HIT)",
-        "current_stop": 1184.2056
+        "signal": "WAIT",
+        "current_stop": 0
     },
     "BOP": {
         "close": 30.93,
