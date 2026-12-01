@@ -10,14 +10,14 @@
         "symbol": "HBL",
         "entry_date": "2026-11-10",
         "entry_price": 311.41,
-        "current_stop_loss": 289.06571428571425,
+        "current_stop_loss": 292.45428571428573,
         "status": "OPEN"
     },
     {
         "symbol": "BAHL",
         "entry_date": "2026-11-10",
         "entry_price": 168.7,
-        "current_stop_loss": 157.52857142857144,
+        "current_stop_loss": 159.0857142857143,
         "status": "OPEN"
     },
     {
@@ -38,7 +38,7 @@
         "symbol": "PIOC",
         "entry_date": "2026-11-10",
         "entry_price": 278.35,
-        "current_stop_loss": 261.45642857142855,
+        "current_stop_loss": 262.93142857142857,
         "status": "OPEN"
     },
     {
@@ -66,7 +66,7 @@
         "symbol": "MLCF",
         "entry_date": "2026-11-10",
         "entry_price": 107.27,
-        "current_stop_loss": 98.6884,
+        "current_stop_loss": 99.56214285714286,
         "status": "OPEN"
     },
     {
@@ -101,7 +101,7 @@
         "symbol": "MCB",
         "entry_date": "2026-11-10",
         "entry_price": 411.45,
-        "current_stop_loss": 388.6792857142857,
+        "current_stop_loss": 391.19714285714286,
         "status": "OPEN"
     },
     {
@@ -115,7 +115,7 @@
         "symbol": "ENGROH",
         "entry_date": "2026-11-10",
         "entry_price": 278.89,
-        "current_stop_loss": 267.9864285714285,
+        "current_stop_loss": 272.7342857142857,
         "status": "OPEN"
     },
     {
@@ -161,21 +161,21 @@
         "symbol": "MARI",
         "entry_date": "2026-11-12",
         "entry_price": 680.06,
-        "current_stop_loss": 658.2492857142856,
+        "current_stop_loss": 664.8307142857143,
         "status": "OPEN"
     },
     {
         "symbol": "GATM",
         "entry_date": "2026-11-13",
         "entry_price": 21.97,
-        "current_stop_loss": 20.57928571428571,
+        "current_stop_loss": 20.43642857142857,
         "status": "OPEN"
     },
     {
         "symbol": "EFERT",
         "entry_date": "2026-11-18",
         "entry_price": 215.43,
-        "current_stop_loss": 205.19285714285715,
+        "current_stop_loss": 205.0357142857143,
         "status": "OPEN"
     },
     {
