@@ -10,14 +10,14 @@
         "symbol": "HBL",
         "entry_date": "2026-11-10",
         "entry_price": 311.41,
-        "current_stop_loss": 292.45428571428573,
+        "current_stop_loss": 291.02214285714285,
         "status": "OPEN"
     },
     {
         "symbol": "BAHL",
         "entry_date": "2026-11-10",
         "entry_price": 168.7,
-        "current_stop_loss": 159.0857142857143,
+        "current_stop_loss": 158.25214285714287,
         "status": "OPEN"
     },
     {
@@ -38,7 +38,7 @@
         "symbol": "PIOC",
         "entry_date": "2026-11-10",
         "entry_price": 278.35,
-        "current_stop_loss": 262.93142857142857,
+        "current_stop_loss": 260.63357142857143,
         "status": "OPEN"
     },
     {
@@ -66,7 +66,7 @@
         "symbol": "MLCF",
         "entry_date": "2026-11-10",
         "entry_price": 107.27,
-        "current_stop_loss": 99.56214285714286,
+        "current_stop_loss": 98.6884,
         "status": "OPEN"
     },
     {
@@ -88,7 +88,11 @@
         "entry_date": "2026-11-10",
         "entry_price": 313.38,
         "current_stop_loss": 288.3096,
-        "status": "OPEN"
+        "status": "CLOSED",
+        "exit_price": 288.05,
+        "exit_date": "2026-12-02",
+        "exit_reason": "Hit Trailing Stop at 288.31",
+        "pnl": -8.082838726147164
     },
     {
         "symbol": "KTML",
@@ -101,21 +105,21 @@
         "symbol": "MCB",
         "entry_date": "2026-11-10",
         "entry_price": 411.45,
-        "current_stop_loss": 391.19714285714286,
+        "current_stop_loss": 390.46500000000003,
         "status": "OPEN"
     },
     {
         "symbol": "FATIMA",
         "entry_date": "2026-11-10",
         "entry_price": 150.6,
-        "current_stop_loss": 138.552,
+        "current_stop_loss": 140.53428571428572,
         "status": "OPEN"
     },
     {
         "symbol": "ENGROH",
         "entry_date": "2026-11-10",
         "entry_price": 278.89,
-        "current_stop_loss": 272.7342857142857,
+        "current_stop_loss": 269.6428571428571,
         "status": "OPEN"
     },
     {
@@ -129,7 +133,7 @@
         "symbol": "FFL",
         "entry_date": "2026-11-11",
         "entry_price": 14.73,
-        "current_stop_loss": 13.5516,
+        "current_stop_loss": 13.757142857142856,
         "status": "OPEN"
     },
     {
@@ -161,21 +165,21 @@
         "symbol": "MARI",
         "entry_date": "2026-11-12",
         "entry_price": 680.06,
-        "current_stop_loss": 664.8307142857143,
+        "current_stop_loss": 662.025,
         "status": "OPEN"
     },
     {
         "symbol": "GATM",
         "entry_date": "2026-11-13",
         "entry_price": 21.97,
-        "current_stop_loss": 20.43642857142857,
+        "current_stop_loss": 20.620714285714286,
         "status": "OPEN"
     },
     {
         "symbol": "EFERT",
         "entry_date": "2026-11-18",
         "entry_price": 215.43,
-        "current_stop_loss": 205.0357142857143,
+        "current_stop_loss": 206.5592857142857,
         "status": "OPEN"
     },
     {
