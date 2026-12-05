@@ -131,8 +131,8 @@
     },
     "FCCL": {
         "close": 58.32,
-        "signal": "EXIT (TRAIL HIT)",
-        "current_stop": 58.5212
+        "signal": "WAIT",
+        "current_stop": 0
     },
     "ENGRO": {
         "close": 485.38,
