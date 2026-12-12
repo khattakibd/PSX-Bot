@@ -128,14 +128,14 @@
         "symbol": "FATIMA",
         "entry_date": "2026-11-10",
         "entry_price": 150.6,
-        "current_stop_loss": 138.552,
+        "current_stop_loss": 139.74214285714288,
         "status": "OPEN"
     },
     {
         "symbol": "ENGROH",
         "entry_date": "2026-11-10",
         "entry_price": 278.89,
-        "current_stop_loss": 281.86499999999995,
+        "current_stop_loss": 282.98785714285714,
         "status": "OPEN"
     },
     {
@@ -149,7 +149,7 @@
         "symbol": "FFL",
         "entry_date": "2026-11-11",
         "entry_price": 14.73,
-        "current_stop_loss": 13.69357142857143,
+        "current_stop_loss": 13.659285714285714,
         "status": "OPEN"
     },
     {
@@ -181,21 +181,21 @@
         "symbol": "MARI",
         "entry_date": "2026-11-12",
         "entry_price": 680.06,
-        "current_stop_loss": 661.5157142857144,
+        "current_stop_loss": 659.2185714285714,
         "status": "OPEN"
     },
     {
         "symbol": "GATM",
         "entry_date": "2026-11-13",
         "entry_price": 21.97,
-        "current_stop_loss": 20.995000000000005,
+        "current_stop_loss": 21.08857142857143,
         "status": "OPEN"
     },
     {
         "symbol": "EFERT",
         "entry_date": "2026-11-18",
         "entry_price": 215.43,
-        "current_stop_loss": 205.75071428571428,
+        "current_stop_loss": 205.54357142857143,
         "status": "OPEN"
     },
     {

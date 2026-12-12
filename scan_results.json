@@ -1,96 +1,96 @@
 {
     "NESTLE": {
-        "close": 7097.0,
+        "close": 7080.0,
         "signal": "WAIT",
         "current_stop": 0
     },
     "PTC": {
-        "close": 44.0,
+        "close": 43.29,
         "signal": "WAIT",
         "current_stop": 0
     },
     "MARI": {
-        "close": 695.69,
+        "close": 693.8,
         "signal": "HOLD",
-        "current_stop": 661.5157142857144
+        "current_stop": 659.2185714285714
     },
     "GAL": {
-        "close": 512.95,
+        "close": 524.48,
         "signal": "WAIT",
         "current_stop": 0
     },
     "PPL": {
-        "close": 206.6,
+        "close": 207.13,
         "signal": "WAIT",
         "current_stop": 0
     },
     "THCCL": {
-        "close": 74.2,
+        "close": 73.97,
         "signal": "HOLD",
         "current_stop": 71.05160000000001
     },
     "KTML": {
-        "close": 44.15,
+        "close": 44.01,
         "signal": "HOLD",
         "current_stop": 39.79
     },
     "SNGP": {
-        "close": 86.7,
+        "close": 87.23,
         "signal": "WAIT",
         "current_stop": 0
     },
     "POL": {
-        "close": 665.0,
+        "close": 666.96,
         "signal": "WAIT",
         "current_stop": 0
     },
     "PIOC": {
-        "close": 266.0,
+        "close": 269.36,
         "signal": "HOLD",
         "current_stop": 256.08200000000005
     },
     "AVN": {
-        "close": 25.14,
+        "close": 24.99,
         "signal": "WAIT",
         "current_stop": 0
     },
     "ATRL": {
-        "close": 881.99,
+        "close": 874.34,
         "signal": "WAIT",
         "current_stop": 0
     },
     "MEBL": {
-        "close": 538.99,
+        "close": 539.54,
         "signal": "WAIT",
         "current_stop": 0
     },
     "OGDC": {
-        "close": 290.43,
+        "close": 290.69,
         "signal": "WAIT",
         "current_stop": 0
     },
     "TRG": {
-        "close": 55.25,
+        "close": 54.75,
         "signal": "WAIT",
         "current_stop": 0
     },
     "CHCC": {
-        "close": 290.5,
+        "close": 293.58,
         "signal": "WAIT",
         "current_stop": 0
     },
     "COLG": {
-        "close": 1269.99,
+        "close": 1270.51,
         "signal": "WAIT",
         "current_stop": 0
     },
     "SAZEW": {
-        "close": 1372.0,
+        "close": 1359.22,
         "signal": "WAIT",
         "current_stop": 0
     },
     "FFC": {
-        "close": 576.87,
+        "close": 576.35,
         "signal": "WAIT",
         "current_stop": 0
     },
@@ -100,37 +100,37 @@
         "current_stop": 0
     },
     "MLCF": {
-        "close": 102.55,
+        "close": 103.68,
         "signal": "HOLD",
         "current_stop": 98.6884
     },
     "FATIMA": {
-        "close": 148.49,
+        "close": 150.0,
         "signal": "HOLD",
-        "current_stop": 138.552
+        "current_stop": 139.74214285714288
     },
     "SYS": {
-        "close": 118.1,
+        "close": 117.86,
         "signal": "WAIT",
         "current_stop": 0
     },
     "CNERGY": {
-        "close": 11.47,
+        "close": 11.4,
         "signal": "WAIT",
         "current_stop": 0
     },
     "GHNI": {
-        "close": 1134.0,
+        "close": 1153.89,
         "signal": "WAIT",
         "current_stop": 0
     },
     "BOP": {
-        "close": 29.49,
+        "close": 29.25,
         "signal": "WAIT",
         "current_stop": 0
     },
     "FCCL": {
-        "close": 57.9,
+        "close": 58.88,
         "signal": "WAIT",
         "current_stop": 0
     },
@@ -140,62 +140,62 @@
         "current_stop": 446.5496
     },
     "AKBL": {
-        "close": 111.71,
+        "close": 111.51,
         "signal": "WAIT",
         "current_stop": 0
     },
     "BAHL": {
-        "close": 164.19,
+        "close": 163.66,
         "signal": "HOLD",
         "current_stop": 155.204
     },
     "KOHC": {
-        "close": 89.0,
+        "close": 90.35,
         "signal": "WAIT",
         "current_stop": 0
     },
     "EFERT": {
-        "close": 217.5,
+        "close": 217.4,
         "signal": "HOLD",
-        "current_stop": 205.75071428571428
+        "current_stop": 205.54357142857143
     },
     "FFL": {
-        "close": 14.9,
+        "close": 14.87,
         "signal": "HOLD",
-        "current_stop": 13.69357142857143
+        "current_stop": 13.659285714285714
     },
     "GATM": {
-        "close": 22.6,
+        "close": 22.7,
         "signal": "HOLD",
-        "current_stop": 20.995000000000005
+        "current_stop": 21.08857142857143
     },
     "UBL": {
-        "close": 292.3,
+        "close": 294.99,
         "signal": "WAIT",
         "current_stop": 0
     },
     "UPFL": {
-        "close": 26304.0,
+        "close": 26278.35,
         "signal": "WAIT",
         "current_stop": 0
     },
     "NCPL": {
-        "close": 47.0,
+        "close": 47.09,
         "signal": "WAIT",
         "current_stop": 0
     },
     "APL": {
-        "close": 565.0,
+        "close": 564.39,
         "signal": "WAIT",
         "current_stop": 0
     },
     "ACPL": {
-        "close": 254.48,
+        "close": 259.05,
         "signal": "WAIT",
         "current_stop": 0
     },
     "BWCL": {
-        "close": 444.48,
+        "close": 446.31,
         "signal": "WAIT",
         "current_stop": 0
     },
@@ -205,42 +205,42 @@
         "current_stop": 23.680799999999998
     },
     "ENGROH": {
-        "close": 301.2,
+        "close": 302.58,
         "signal": "HOLD",
-        "current_stop": 281.86499999999995
+        "current_stop": 282.98785714285714
     },
     "MCB": {
-        "close": 385.99,
+        "close": 385.91,
         "signal": "HOLD",
         "current_stop": 378.534
     },
     "LUCK": {
-        "close": 418.0,
+        "close": 418.93,
         "signal": "HOLD",
         "current_stop": 415.0212
     },
     "NML": {
-        "close": 128.42,
+        "close": 128.06,
         "signal": "HOLD",
         "current_stop": 125.47879999999999
     },
     "NBP": {
-        "close": 175.4,
+        "close": 176.48,
         "signal": "HOLD",
         "current_stop": 169.1328
     },
     "PSO": {
-        "close": 352.3,
+        "close": 353.17,
         "signal": "HOLD",
         "current_stop": 344.7056
     },
     "HBL": {
-        "close": 288.25,
+        "close": 287.41,
         "signal": "HOLD",
         "current_stop": 286.4972
     },
     "DGKC": {
-        "close": 202.0,
+        "close": 202.69,
         "signal": "HOLD",
         "current_stop": 196.4292
     }
