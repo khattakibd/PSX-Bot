@@ -17,7 +17,7 @@
         "symbol": "BAHL",
         "entry_date": "2026-11-10",
         "entry_price": 168.7,
-        "current_stop_loss": 155.21714285714287,
+        "current_stop_loss": 155.204,
         "status": "OPEN"
     },
     {
@@ -54,7 +54,11 @@
         "entry_date": "2026-11-10",
         "entry_price": 451.11,
         "current_stop_loss": 415.0212,
-        "status": "OPEN"
+        "status": "CLOSED",
+        "exit_price": 410.22,
+        "exit_date": "2026-12-17",
+        "exit_reason": "Hit Trailing Stop at 415.02",
+        "pnl": -9.064308040167584
     },
     {
         "symbol": "FCCL",
@@ -90,14 +94,22 @@
         "entry_date": "2026-11-10",
         "entry_price": 136.39,
         "current_stop_loss": 125.47879999999999,
-        "status": "OPEN"
+        "status": "CLOSED",
+        "exit_price": 122.99,
+        "exit_date": "2026-12-17",
+        "exit_reason": "Hit Trailing Stop at 125.48",
+        "pnl": -9.824767211672404
     },
     {
         "symbol": "DGKC",
         "entry_date": "2026-11-10",
         "entry_price": 213.51,
         "current_stop_loss": 196.4292,
-        "status": "OPEN"
+        "status": "CLOSED",
+        "exit_price": 195.67,
+        "exit_date": "2026-12-17",
+        "exit_reason": "Hit Trailing Stop at 196.43",
+        "pnl": -8.355580534869562
     },
     {
         "symbol": "CHCC",
@@ -128,14 +140,14 @@
         "symbol": "FATIMA",
         "entry_date": "2026-11-10",
         "entry_price": 150.6,
-        "current_stop_loss": 139.37428571428572,
+        "current_stop_loss": 138.552,
         "status": "OPEN"
     },
     {
         "symbol": "ENGROH",
         "entry_date": "2026-11-10",
         "entry_price": 278.89,
-        "current_stop_loss": 285.48857142857145,
+        "current_stop_loss": 284.8178571428571,
         "status": "OPEN"
     },
     {
@@ -157,7 +169,11 @@
         "entry_date": "2026-11-11",
         "entry_price": 77.23,
         "current_stop_loss": 71.05160000000001,
-        "status": "OPEN"
+        "status": "CLOSED",
+        "exit_price": 70.36,
+        "exit_date": "2026-12-17",
+        "exit_reason": "Hit Trailing Stop at 71.05",
+        "pnl": -8.89550692735984
     },
     {
         "symbol": "PSO",
@@ -181,21 +197,21 @@
         "symbol": "MARI",
         "entry_date": "2026-11-12",
         "entry_price": 680.06,
-        "current_stop_loss": 653.6071428571428,
+        "current_stop_loss": 646.5778571428572,
         "status": "OPEN"
     },
     {
         "symbol": "GATM",
         "entry_date": "2026-11-13",
         "entry_price": 21.97,
-        "current_stop_loss": 20.757142857142856,
+        "current_stop_loss": 20.400714285714287,
         "status": "OPEN"
     },
     {
         "symbol": "EFERT",
         "entry_date": "2026-11-18",
         "entry_price": 215.43,
-        "current_stop_loss": 211.66714285714286,
+        "current_stop_loss": 211.37142857142857,
         "status": "OPEN"
     },
     {
