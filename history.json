@@ -147,7 +147,7 @@
         "symbol": "ENGROH",
         "entry_date": "2026-11-10",
         "entry_price": 278.89,
-        "current_stop_loss": 284.8178571428571,
+        "current_stop_loss": 286.7892857142857,
         "status": "OPEN"
     },
     {
@@ -197,21 +197,21 @@
         "symbol": "MARI",
         "entry_date": "2026-11-12",
         "entry_price": 680.06,
-        "current_stop_loss": 646.5778571428572,
+        "current_stop_loss": 638.3878571428571,
         "status": "OPEN"
     },
     {
         "symbol": "GATM",
         "entry_date": "2026-11-13",
         "entry_price": 21.97,
-        "current_stop_loss": 20.400714285714287,
+        "current_stop_loss": 20.27571428571429,
         "status": "OPEN"
     },
     {
         "symbol": "EFERT",
         "entry_date": "2026-11-18",
         "entry_price": 215.43,
-        "current_stop_loss": 211.37142857142857,
+        "current_stop_loss": 213.19857142857143,
         "status": "OPEN"
     },
     {
