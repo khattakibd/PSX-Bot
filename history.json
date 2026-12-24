@@ -51,7 +51,11 @@
         "entry_date": "2026-11-10",
         "entry_price": 278.35,
         "current_stop_loss": 256.08200000000005,
-        "status": "OPEN"
+        "status": "CLOSED",
+        "exit_price": 255.79,
+        "exit_date": "2026-12-24",
+        "exit_reason": "Hit Trailing Stop at 256.08",
+        "pnl": -8.104903897970193
     },
     {
         "symbol": "LUCK",
@@ -155,7 +159,7 @@
         "symbol": "ENGROH",
         "entry_date": "2026-11-10",
         "entry_price": 278.89,
-        "current_stop_loss": 283.2314285714285,
+        "current_stop_loss": 282.2314285714286,
         "status": "OPEN"
     },
     {
@@ -209,7 +213,7 @@
         "symbol": "MARI",
         "entry_date": "2026-11-12",
         "entry_price": 680.06,
-        "current_stop_loss": 635.7907142857142,
+        "current_stop_loss": 634.0021428571429,
         "status": "OPEN"
     },
     {
@@ -223,7 +227,7 @@
         "symbol": "EFERT",
         "entry_date": "2026-11-18",
         "entry_price": 215.43,
-        "current_stop_loss": 210.37571428571428,
+        "current_stop_loss": 212.89857142857144,
         "status": "OPEN"
     },
     {
@@ -231,6 +235,13 @@
         "entry_date": "2026-11-19",
         "entry_price": 25.74,
         "current_stop_loss": 23.680799999999998,
+        "status": "OPEN"
+    },
+    {
+        "symbol": "POL",
+        "entry_date": "2026-12-24",
+        "entry_price": 702.34,
+        "current_stop_loss": 646.1528000000001,
         "status": "OPEN"
     }
 ]
