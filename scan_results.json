@@ -156,8 +156,8 @@
     },
     "PIOC": {
         "close": 255.79,
-        "signal": "EXIT (TRAIL HIT)",
-        "current_stop": 256.08200000000005
+        "signal": "WAIT",
+        "current_stop": 0
     },
     "FFC": {
         "close": 575.4,
@@ -206,8 +206,8 @@
     },
     "POL": {
         "close": 702.34,
-        "signal": "BUY",
-        "current_stop": 646.1528000000001
+        "signal": "HOLD",
+        "current_stop": 681.0807142857143
     },
     "TRG": {
         "close": 53.51,
